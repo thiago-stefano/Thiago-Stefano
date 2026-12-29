@@ -1,6 +1,6 @@
-### Desenvolvimento de jogos 3D para web
+### Engenheiro de Software
 
-Concluí o curso de Engenharia de Software (colação de grau pendente) e desenvolvo jogos 3D multiplayer para navegador na [Stefano Labs](https://stefanolabs.com/pt/), um estúdio independente. Os jogos são gratuitos e rodam no computador e no celular, sem instalação.
+Desenvolvedor de jogos 3D, ferramentas e sites. Os jogos são publicados pela [Stefano Labs](https://stefanolabs.com/pt/), um estúdio independente. São gratuitos e rodam no computador e no celular, sem instalação.
 
 #### Projetos principais
 
@@ -35,4 +35,4 @@ Os repositórios dos jogos são privados.
 
 ---
 
-**English:** I have completed a Software Engineering degree program (graduation ceremony pending) and develop 3D multiplayer browser games at [Stefano Labs](https://stefanolabs.com/), an independent studio. The game repositories are private.
+**English:** Software Engineer. I develop 3D games, tools and websites. The games are published by [Stefano Labs](https://stefanolabs.com/), an independent studio. The game repositories are private.
