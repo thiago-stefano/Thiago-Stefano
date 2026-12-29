@@ -2,7 +2,7 @@
 
 Desenvolvedor de jogos 3D, ferramentas e sites. Os jogos são publicados pela [Stefano Labs](https://stefanolabs.com/pt/), um estúdio independente. São gratuitos e rodam no computador e no celular, sem instalação.
 
-#### Projetos principais
+#### Jogos
 
 <table>
   <tr>
@@ -19,20 +19,23 @@ Desenvolvedor de jogos 3D, ferramentas e sites. Os jogos são publicados pela [S
   </tr>
 </table>
 
-#### Participação
-
 Também participo da criação de dois jogos do estúdio, ambos em fase de testes:
 
 - **[Contact Front](https://stefanolabs.com/pt/contact-front)**: tiro em primeira pessoa, com partidas de seis contra seis e um modo cooperativo.
 - **[Street Surge](https://stefanolabs.com/pt/street-surge)**: corrida de combate com 40 carros e 20 pistas.
 
+#### Sites
+
+- **[1st Line Homes](https://www.1stlinehomes.com/pt-BR)**: site de uma administradora de casas de temporada na região de Orlando, nos Estados Unidos, em português, inglês e espanhol. Desenvolvimento e manutenção.
+
 #### Tecnologias
 
 - **War of Armor:** TypeScript, Three.js, WebSocket, Node.js, Vite e Vitest
+- **1st Line Homes:** TypeScript, Next.js, React, Tailwind CSS, Hono, Supabase e Cloudflare Workers
 - **Estudos:** Java e Spring Boot
 
-Os repositórios dos jogos são privados.
+Os repositórios dos projetos são privados.
 
 ---
 
-**English:** Software Engineer. I develop 3D games, tools and websites. The games are published by [Stefano Labs](https://stefanolabs.com/), an independent studio. The game repositories are private.
+**English:** Software Engineer. I develop 3D games, tools and websites. The games are published by [Stefano Labs](https://stefanolabs.com/), an independent studio. The project repositories are private.
